@@ -1,0 +1,21 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Node.js
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.sqlite3
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
